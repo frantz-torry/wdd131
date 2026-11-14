@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A responsive album featuring beautiful temples around the world.">
+    <meta name="author" content="Frantz-Torry Thermidor">
+
+    <title>Temple Album | WDD 131</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="styles/temples.css">
+    <link rel="stylesheet" href="styles/temples-large.css">
+
+
+    <script src="scripts/temples.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <h2>Temple Album</h2>
+
+            <button id="menuButton" aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="navMenu">
+                <a href="temples.html">Home</a>
+                <a href="#old">Old</a>
+                <a href="#new">New</a>
+                <a href="#large">Large</a>
+                <a href="#small">Small</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Temple Gallery</h1>
+
+        <div class="temple-grid">
+
+            <figure>
+                <img src="images/layton-temple-fading-sunset.jpg.webp"
+                    alt="Layton temple fading sunset"
+                    loading="lazy">
+                <figcaption>Layton temple fading sunset</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/layton-temple-new-life.jpg.webp"
+                    alt="Layton temple new life"
+                    loading="lazy">
+                <figcaption>Layton Temple New Life</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/los-angeles-temple-glory-to-the-highest.jpg.webp"
+                    alt="Los Angeles Temple"
+                    loading="lazy">
+                <figcaption>Los Angeles Temple</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/orem-temple-summer-sunrise-updated.jpg.webp"
+                    alt="Orem Temple Summer"
+                    loading="lazy">
+                <figcaption>Orem Temple</figcaption>
+            </figure>
+
+            <figure>
+                 <img src="images/red-cliffs-temple-i-stand-all-amazed.jpg.webp"
+                alt="Red Cliffs Temple"
+                    loading="lazy">
+                <figcaption>Red Cliffs Temple</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/richmond-temple-the-morning-breaks.jpg.webp"
+                    alt="Richmond Temple"
+                    loading="lazy">
+                <figcaption>Richmond Temple</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/salt-lake-temple-eternal-beauty-updated.jpg.webp"
+                    alt="Salt Lake Temple"
+                    loading="lazy">
+                <figcaption>Salt Lake Temple</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/st-george-temple-heavenly-sunset.jpg.webp"
+                    alt="St George Temple"
+                    loading="lazy">
+                <figcaption>St Geaoge's Temple</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/taylorsville-temple-sunrise-glow.jpg.webp"
+                    alt="Taylorsville Temple"
+                    loading="lazy">
+                <figcaption>Taylorsville Temple</figcaption>
+            </figure>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> | Temple Album | Frantz-Torry Thermidor</p>
+        <p>Last Modification: <span id="lastModified"></span></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+@media screen and (min-width: 38rem) {
+
+
+
+    .header-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header h2 {
+        font-size: 1.8rem;
+    }
+
+
+
+    #menuButton {
+        display: none;
+    }
+
+
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        margin-top: 0;
+        gap: 0.5rem;
+    }
+
+    nav a {
+        border: none;
+        padding: 0.7rem 1rem;
+        border-radius: 5px;
+    }
+
+
+
+    .temple-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+}
+
+
+
+@media screen and (min-width: 60rem) {
+
+    .temple-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    figure img {
+        height: 250px;
+    }
+
+}
