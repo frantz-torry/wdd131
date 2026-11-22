@@ -1,0 +1,153 @@
+
+/* General page styling */
+:root {
+    --primary-color: #00209f;
+    --secondary-color: #d21034;
+    --accent-color: #ffffff;
+    --text-color: #222222;
+    --background-color: #f5f5f5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    text-align: center;
+    padding: 25px;
+    border-bottom: 10px solid var(--secondary-color);
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+/* Hero image */
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Data and Weather sections */
+.data,
+.weather {
+    background-color: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-bottom: 1px solid #dddddd;
+}
+
+.data h2,
+.weather h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.data-content p,
+.weather-content p {
+    font-size: 1.1rem;
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+.data-content strong,
+.weather-content strong {
+    margin-right: 8px;
+}
+
+/* Mobile weather icon */
+.weather-icon {
+    display: block;
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin: 0 auto 25px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Desktop layout */
+@media screen and (min-width: 700px) {
+
+    header {
+        padding: 35px;
+    }
+
+    header h1 {
+        font-size: 3.5rem;
+    }
+
+    main {
+        position: relative;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 650px;
+        object-fit: cover;
+    }
+
+    .data,
+    .weather {
+        position: absolute;
+        width: 310px;
+        background-color: rgba(255, 255, 255, 0.85);
+        padding: 20px;
+        border: none;
+    }
+
+    .data {
+        top: 45px;
+        left: 25px;
+    }
+
+    .weather {
+        bottom: 40px;
+        right: 25px;
+    }
+
+    .data h2,
+    .weather h2 {
+        background-color: var(--primary-color);
+        color: white;
+        padding: 15px;
+        margin: -20px -20px 25px;
+        text-align: left;
+        font-size: 1.6rem;
+    }
+
+    /* Hide mobile SVG on desktop */
+    .weather-icon {
+        display: none;
+    }
+
+    /* Desktop weather icon using pseudo-element */
+    .weather h2::after {
+        content: " ⛅";
+        margin-left: 15px;
+    }
+
+    footer {
+        padding: 35px;
+    }
+}

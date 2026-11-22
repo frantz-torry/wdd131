@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Haiti, its culture, geography, and weather.">
+    <meta name="author" content="Frantz-Torry Thermidor">
+    <title>Haiti | Country Information</title>
+    <link rel="stylesheet" href="styles/place.css">
+    <script src="scripts/place.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Haiti</h1>
+    </header>
+
+    <main>
+        <div class="hero">
+            <picture>
+                <source
+                    srcset="images/large_image_haiti-2.webp"
+                    media="(min-width: 700px)">
+                <img
+                    src="images/Beatifull_citadelle.webp"
+                    alt="The Citadelle Laferrière in Haiti">
+            </picture>
+        </div>
+
+        <section class="data">
+            <h2>Data</h2>
+            <div class="data-content">
+                <p><strong>Area:</strong> 27,750 sq km</p>
+                <p><strong>Population:</strong> 11,867,000</p>
+                <p><strong>Capital:</strong> Port-au-Prince</p>
+                <p><strong>Languages:</strong> Haitian Creole, French</p>
+                <p><strong>Currency:</strong> Haitian Gourde</p>
+                <p><strong>Time Zone:</strong> UTC-5</p>
+                <p><strong>Calling Code:</strong> +509</p>
+                <p><strong>Internet TLD:</strong> .ht</p>
+            </div>
+        </section>
+
+        <section class="weather">
+            <h2>Weather</h2>
+
+            <img
+                class="weather-icon"
+                src="images/weather_icon.jpeg"
+                alt="Partly cloudy weather">
+
+            <div class="weather-content">
+                <p><strong>Temperature:</strong> <span id="temperature">28</span> °C</p>
+                <p><strong>Conditions:</strong> Partly Cloudy</p>
+                <p><strong>Wind:</strong> <span id="wind-speed">10</span> km/h</p>
+                <p><strong>Wind Chill:</strong> <span id="windchill">N/A</span></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Frantz-Torry Thermidor | Haiti</p>
+        <p>Last Modification: <span id="lastModified"></span></p>
+    </footer>
+</body>
+</html>
