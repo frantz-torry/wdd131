@@ -122,3 +122,9 @@ footer {
 footer p {
     margin: 0.3rem;
 }
+.temple-grid img {
+    width: 450px;
+    height: 250px;
+    object-fit: cover;
+    max-width: 100%;
+}
