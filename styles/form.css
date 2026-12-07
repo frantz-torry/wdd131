@@ -1,0 +1,145 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #FFF9F2;
+    color: #292929;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #00209F;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+form > label {
+    display: block;
+    font-weight: bold;
+    margin-top: 18px;
+    margin-bottom: 6px;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+fieldset {
+    border: 1px solid #00209F;
+    border-radius: 5px;
+    margin-top: 20px;
+    padding: 15px;
+}
+
+legend {
+    color: #00209F;
+    font-weight: bold;
+    padding: 0 5px;
+}
+
+fieldset label {
+    display: block;
+    margin: 8px 0;
+}
+
+.rating-options label {
+    margin-bottom: 12px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.small-text {
+    font-size: 0.9rem;
+    margin-top: 0;
+}
+
+input[type="submit"] {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background-color: #D21034;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #00209F;
+}
+
+.confirmation {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.confirmation h2 {
+    color: #00209F;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #D21034;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.back-link:hover {
+    background-color: #00209F;
+}
+
+footer {
+    background-color: #00209F;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 0.9rem;
+}
+@media screen and (min-width: 600px) {
+    main {
+        padding: 30px;
+    }
+
+    .rating-options {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
